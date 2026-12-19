@@ -1,0 +1,20 @@
+Approximate local scale | Antonio le Bresilien
+Jiurui GUO | Computer Graphics
+
+The height reference of 2.20 m applies to the series. I used the distance from the support plane to the crown as a proxy for this figure. I did not measure the sculpture on site.
+Ville de Paris, 2022 DAC 679, p. 1.
+
+COLMAP reference height in local reconstruction units    3.34593
+COLMAP uniform scale in metres per unit                  0.657515
+Metashape uniform scale in metres per unit               0.477412593
+Number of paired camera centers                          138
+Median camera center separation in metres                0.038401
+95th percentile separation in metres                     0.060962
+Cleaned full mesh height in metres                       2.171070
+
+The 4 x 4 similarity matrix below maps Metashape internal coordinates to local metres with Z up. Multiply each column vector [x, y, z, 1] by this matrix on the left. The GLB is already scaled and uses Y up. Applying the transform again would change its size.
+
+ 0.1324708265   0.1326009806   0.4390799969   2.5924032460
+-0.0441729527   0.4585902375  -0.1251660017  -0.7081518627
+-0.4565336943  -0.0058955635   0.1395170669   1.4626614097
+ 0.0000000000   0.0000000000   0.0000000000   1.0000000000
